@@ -1,6 +1,6 @@
 body {
     margin: 0;
-    
+
     background-color: rgba(255, 84, 84, 0.699);
 }
 
@@ -20,11 +20,33 @@ nav {
 
 }
 
+#noticias{
+    display: flex;
+    justify-content: space-around;
+    border-radius: 35px;
+   
+
+}
+
 .noticia {
+
+    margin: 10px;
+    text-align: center;
+
+    border:5px solid white;
     background-color: rgb(134, 0, 0);
     color: white;
 }
 
 .img_noticia{
     width: 400px;
+}
+
+footer {
+    padding: 10px;
+    text-align: center;
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(134, 0, 0);
+    color: white;
 }
