@@ -1,0 +1,30 @@
+body {
+    margin: 0;
+    
+    background-color: rgba(255, 84, 84, 0.699);
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    background-color: red;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    color: black;
+}
+
+#Icon {
+    width: 65px;
+
+}
+
+.noticia {
+    background-color: rgb(134, 0, 0);
+    color: white;
+}
+
+.img_noticia{
+    width: 400px;
+}
