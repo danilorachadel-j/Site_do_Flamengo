@@ -50,3 +50,55 @@ footer {
     background-color: rgb(134, 0, 0);
     color: white;
 }
+
+/* Estilização da Escalação */
+#escalacao-container {
+    background-color: #4a76ba; /* Cor azulada idêntica à imagem */
+    margin: 20px;
+    padding: 20px;
+    border-radius: 50px; /* Bordas bem arredondadas como na foto */
+    text-align: center;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+#escalacao-container h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.escalacao-grid {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.jogador {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 100px;
+}
+
+.icon-user {
+    font-size: 30px; /* Representando o ícone azul da imagem */
+    margin-bottom: 10px;
+    filter: drop-shadow(0px 2px 2px rgba(0,0,0,0.3));
+}
+
+.jogador p {
+    font-size: 14px;
+    font-weight: bold;
+    margin: 0;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+/* Ajuste para responsividade */
+@media (max-width: 768px) {
+    .escalacao-grid {
+        flex-direction: row;
+        justify-content: center;
+    }
+}
